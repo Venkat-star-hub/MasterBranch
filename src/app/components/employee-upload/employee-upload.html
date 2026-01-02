@@ -1,0 +1,28 @@
+<!-- <div class="upload-container">
+  <h2>Employee Excel Upload</h2>
+
+  <input type="file"
+         accept=".xlsx,.xls"
+         (change)="onFileSelected($event)" />
+
+  <br /><br />
+
+  <button (click)="uploadFile()">Upload</button>
+
+  <p class="message">{{ message }}</p>
+</div> -->
+
+<div class="upload-container">
+  <h2>Employee Excel Upload</h2>
+
+  <input
+    type="file"
+    accept=".xlsx,.xls"
+    (change)="onFileSelected($event)" />
+
+  <br /><br />
+
+  <button (click)="uploadFile()">Upload</button>
+
+  <p class="message">{{ message }}</p>
+</div>

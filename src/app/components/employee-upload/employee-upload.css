@@ -1,0 +1,86 @@
+.upload-container {
+  width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  text-align: center;
+}
+
+button {
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+.message {
+  margin-top: 15px;
+  color: green;
+}
+/* Upload container styling */
+.upload-container {
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px 25px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f); /* soft peach gradient */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Heading styling */
+.upload-container h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff4500; /* orange-red */
+  text-shadow: 1px 1px 2px #aaa;
+  margin-bottom: 20px;
+}
+
+/* File input styling */
+.upload-container input[type="file"] {
+  padding: 8px;
+  border-radius: 6px;
+  border: 2px solid #ff7f50; /* coral border */
+  background-color: #fff5ee; /* seashell */
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+/* Input hover effect */
+.upload-container input[type="file"]:hover {
+  border-color: #ff4500; /* dark orange */
+  box-shadow: 0 0 5px #ff4500;
+}
+
+/* Upload button styling */
+.upload-container button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(90deg, #1e90ff, #00bfff); /* blue gradient */
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+/* Button hover effect */
+.upload-container button:hover {
+  background: linear-gradient(90deg, #00bfff, #1e90ff);
+  transform: scale(1.05);
+}
+
+/* Message styling */
+.upload-container .message {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #008000; /* green message */
+}
+
+/* Optional: style for error message */
+.upload-container .message.error {
+  color: red;
+}

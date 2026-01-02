@@ -1,0 +1,106 @@
+/* ===============================
+   Employee List Title
+   =============================== */
+.employee-title {
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  color: #1e90ff; /* Dodger Blue */
+  text-shadow: 1px 1px 2px #aaa;
+  margin-bottom: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* ===============================
+   Search Container
+   =============================== */
+.search-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-container label {
+  font-weight: bold;
+  font-size: 16px;
+  color: #ff4500; /* Orange-Red */
+  text-shadow: 0.5px 0.5px 1px #aaa;
+}
+
+.search-container input[type="text"] {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 2px solid #1e90ff;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.search-container input[type="text"]:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 5px #00bfff;
+}
+
+.search-container button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(90deg, #1e90ff, #00bfff);
+  color: white;
+  transition: all 0.3s;
+}
+
+.search-container button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #00bfff, #1e90ff);
+}
+
+/* ===============================
+   Employee Table
+   =============================== */
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Arial', sans-serif;
+}
+
+.employee-table th {
+  background-color: #1e90ff;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.employee-table td {
+  text-align: center;
+  padding: 8px;
+  border: 1px solid #ccc;
+  transition: background-color 0.3s;
+}
+
+/* ===============================
+   Row Highlight for Search Match
+   =============================== */
+.highlight-row {
+  background-color: #ffffcc; /* Light Yellow */
+}
+
+/* ===============================
+   Alert Cell Styling
+   =============================== */
+.alert-cell {
+  background-color: #ff4d4d; /* Red for alert */
+  color: white;
+  font-weight: bold;
+}
+
+/* ===============================
+   Table Hover Effect
+   =============================== */
+.employee-table tbody tr:hover {
+  background-color: #f0f8ff; /* Light blue hover */
+}

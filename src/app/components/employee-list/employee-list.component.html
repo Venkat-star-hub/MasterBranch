@@ -1,0 +1,64 @@
+
+
+<h2 class="employee-title">Employee List</h2>
+
+<div *ngIf="loading">Loading employees...</div>
+
+<!-- Search by ID -->
+<div *ngIf="!loading" style="margin-bottom: 10px;" class="search-container">
+  <label for="searchId">Search By ID: </label>
+  <input id="searchId" type="text" [(ngModel)]="searchId" placeholder="Enter ID">
+  <button (click)="searchById()">Search</button>
+  <button (click)="searchId=''; searchById()">Reset</button>
+</div>
+
+<table *ngIf="!loading" border="1" cellpadding="8" cellspacing="0" class="employee-table">
+  <thead>
+    <tr>
+      <th>ID</th>
+        <th>Staff ID</th>
+      <th>Name</th>
+      <th>Designation</th>
+      <th>Department</th>
+      <th>Date Of Joining</th>
+      <th>Salary Type</th>
+      <th>Salary</th>
+      <th>Mobile</th>
+      <th>Previous Experience</th>
+      <th>Previous Salary</th>
+      <th>Aadhaar</th>
+      <th>Address</th>
+      <th>PAN</th>
+      <th>PF</th>
+      <th>ESI</th>
+      <th>Term Ending</th>
+      <th>11 Month Alert</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let emp of filteredEmployees" [ngClass]="{'highlight-row': isMatch(emp)}">
+      <td>{{ emp.id }}</td>
+      <td class="staff-id">{{ emp.staffId }}</td>
+      <td>{{ emp.name }}</td>
+      <td>{{ emp.designation }}</td>
+      <td>{{ emp.department }}</td>
+      <td>{{ emp.dateOfJoining }}</td>
+      <td>{{ emp.salaryType }}</td>
+      <td>{{ emp.salary }}</td>
+      <td>{{ emp.mobileNumber }}</td>
+      <td>{{ emp.previousExperience }}</td>
+      <td>{{ emp.previousSalary }}</td>
+      <td>{{ emp.aadhaarNumber }}</td>
+      <td>{{ emp.residentialAddress }}</td>
+      <td>{{ emp.panNumber }}</td>
+      <td>{{ emp.pf ? 'Yes' : 'No' }}</td>
+      <td>{{ emp.esi ? 'Yes' : 'No' }}</td>
+      <td>{{ emp.termEnding }}</td>
+      <td [ngClass]="{'alert-cell': emp.alert11Months}">
+        {{ emp.alert11Months ? 'Yes' : 'No' }}
+        <img *ngIf="emp.alert11Months" src="assets/warning.png" alt="Warning" width="16" height="16" style="margin-left:5px;">
+      </td>
+    </tr>
+  </tbody>
+</table>
